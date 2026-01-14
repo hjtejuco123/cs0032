@@ -301,7 +301,7 @@ Each team member answers:
 
 ## **Conclusion**
 
-Scrum turns complex requirements—like those for an online bookstore—into manageable, value-driven iterations. By maintaining a clear Product Backlog, planning collaboratively, inspecting daily, and adapting relentlessly, teams deliver high-quality software that meets both functional needs and non-functional excellence.
+Scrum turns complex requirements like those for an online bookstore into manageable, value-driven iterations. By maintaining a clear Product Backlog, planning collaboratively, inspecting daily, and adapting relentlessly, teams deliver high-quality software that meets both functional needs and non-functional excellence.
 
 
 - Example
@@ -430,15 +430,4 @@ The system must be **secure, accessible, and scalable** during peak registration
   → Add “Character limit: 500” to PB-02 acceptance criteria  
   → New item: “Export event list as iCal” (requested by student council)
 
----
-
-## ✅ Why This Example Works
-
-- **Real-world relevance**: Solves a common campus pain point.
-- **Clear alignment**: Every FR/NFR maps to backlog items.
-- **Scrum fidelity**: Full cycle from backlog to standup to retrospective.
-- **Inclusive design**: Accessibility and security baked in from day one.
-- **Measurable NFRs**: Performance, uptime, and compliance are testable.
-
----
 
